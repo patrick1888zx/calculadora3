@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora - HTML & JS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="Calculadora">
+    <div class="screen" id="screen" aria-live="polite">0</div>
+
+    <div class="keys">
+      <button class="btn function" data-action="clear" title="C">C</button>
+      <button class="btn function" data-action="back" title="⌫">⌫</button>
+      <button class="btn function" data-action="percent" title="%">%</button>
+      <button class="btn operator" data-value="/" title="Dividir">÷</button>
+
+      <button class="btn number" data-value="7">7</button>
+      <button class="btn number" data-value="8">8</button>
+      <button class="btn number" data-value="9">9</button>
+      <button class="btn operator" data-value="*" title="Multiplicar">×</button>
+
+      <button class="btn number" data-value="4">4</button>
+      <button class="btn number" data-value="5">5</button>
+      <button class="btn number" data-value="6">6</button>
+      <button class="btn operator" data-value="-" title="Restar">−</button>
+
+      <button class="btn number" data-value="1">1</button>
+      <button class="btn number" data-value="2">2</button>
+      <button class="btn number" data-value="3">3</button>
+      <button class="btn operator" data-value="+" title="Sumar">+</button>
+
+      <button class="btn number zero" data-value="0">0</button>
+      <button class="btn number" data-value=".">.</button>
+      <button class="btn equals" data-action="equals" title="Igual">=</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
